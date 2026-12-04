@@ -78,6 +78,7 @@ Payload Sweep Results
 | 128 bytes | ___ ms |
 | 256 bytes | ___ ms |
 | 512 bytes | ___ ms |
+
 Concurrency Demonstration
 The threaded server supports a maximum of six simultaneous connections. When the sixth connection is active, additional connections are rejected with the message:
 rejected: cap reached (6)
