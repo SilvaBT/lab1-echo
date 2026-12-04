@@ -82,5 +82,21 @@ Concurrency Demonstration
 The threaded server supports a maximum of six simultaneous connections. When the sixth connection is active, additional connections are rejected with the message:
 rejected: cap reached (6)
 
+## Screenshots
+
+The following screenshots provide evidence of the successful execution of the lab exercises.
+
+### 1. TCP Echo Client
+![TCP RTT Output](screenshots/01-tcp-rtt.png)
+
+### 2. UDP Echo Client
+![UDP RTT Output](screenshots/02-udp-rtt.png)
+
+### 3. Payload Size Sweep
+![Payload Sweep Results](screenshots/03-payload-sweep.png)
+
+### 4. Concurrent Client Handling
+![Concurrency Cap Results](screenshots/04-concurrency-cap.png)
+
 Conclusion
 This project demonstrates practical socket programming using TCP and UDP, RTT measurement, payload-size analysis, and concurrent client handling using Python threading.
